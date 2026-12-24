@@ -1,0 +1,33 @@
+# data and media
+data/
+datasets/
+cache/
+outputs/
+*.mp4
+*.mov
+*.avi
+*.mat
+*.npy
+*.npz
+*.pkl
+*.csv
+*.xlsx
+*.xmp
+*.jpg
+*.jpeg
+*.png
+# weights
+*.pt
+*.pth
+*.onnx
+# secrets
+.env*
+*.key
+*.pem
+kaggle.json
+.modal.toml
+# python / os
+__pycache__/
+.venv/
+.ipynb_checkpoints/
+.DS_Store
