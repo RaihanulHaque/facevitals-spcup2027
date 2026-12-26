@@ -1,0 +1,3 @@
+loader = "physdrive"
+kaggle = "sirajummunir/physdrive-rgb"
+private = false

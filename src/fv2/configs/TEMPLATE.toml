@@ -1,0 +1,28 @@
+# Copy this file to <new_name>.toml and fill it in. No Python is needed for a new hospital.
+# Use a NEW name for every delivery, even from the same hospital: people keep their codes that way.
+loader = "sheet"
+kaggle = "owner/dataset-name"   # a PRIVATE Kaggle dataset; delete this line if the data is only on disk
+private = true                  # names become codes, no face crops, Kaggle job without internet
+approval = ""                   # required: ethics approval number, and who holds the consent forms
+# role = "test"                 # uncomment to keep the whole dataset for testing only
+sheet = "records.csv"           # one row per video
+
+[columns]                       # left: fixed. right: the column title in the sheet
+video = "video"                 # file name of the video
+person = "patient_id"           # the same value for every video of one person
+# One reading per video:
+hr = "hr"
+spo2 = "spo2"
+age = "age"
+# Better: readings saved throughout the video. Give the column holding the CSV file name instead of hr / spo2:
+# readings = "readings_file"
+
+# [readings]                    # column titles inside each readings CSV
+# time = "time_s"               # seconds from the start of the video
+# hr = "hr"
+# spo2 = "spo2"
+# ppg = "ppg"
+
+[info]                          # optional group facts, for fairness checks. Nothing that identifies a person.
+skin = { column = "skin_tone" }
+abnormal = { column = "group", equals = "patient" }
