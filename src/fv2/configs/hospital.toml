@@ -1,0 +1,24 @@
+# The competition organizers' clinical set: one phone video and one oximeter reading per row.
+loader = "sheet"
+kaggle = "faaahim/mm-he-dataset-ieee-spc"
+private = true
+approval = "Organizers' dataset; ethics approval Sri Ramachandra IEC/23/FEB/177/08"
+sheet = "all_records.csv"
+
+# Do not change: person codes, and so the train/test split, depend on this rule.
+person_ignore = '[^a-z]'
+
+[columns]
+video = "Video File"
+person = "NAME"
+person_backup = "ID"                     # used when the person column is empty
+person_backup_pattern = 'S_(?:N|AB)\d+'
+hr = "PR"
+spo2 = "SpO2"
+age = "AGE"                              # only "60 or older" is kept
+
+[info]
+skin = { column = "SKIN TONE" }
+resting = { column = "PROTOCOL", equals = "Resting" }
+abnormal = { column = "SHEET", starts = "Abnormal" }
+light = { column = "ID", pattern = '_(Dim|Med|Bright)_', otherwise = "Normal" }

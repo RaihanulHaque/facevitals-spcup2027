@@ -1,0 +1,75 @@
+{
+ "name": "rahi-pos-v1",
+ "date": "2026-12-26",
+ "code": "7a28ac1+changes",
+ "note": "untrained method, for comparison",
+ "target": "hr",
+ "protocol": "v1",
+ "data": "hospital",
+ "extra": [],
+ "model": "pos",
+ "features": "shared-v1",
+ "settings": {},
+ "max_miss": null,
+ "weights": null,
+ "minutes": 0.0,
+ "scores": {
+  "n": 163,
+  "people": 86,
+  "mae": 16.943,
+  "rmse": 22.805,
+  "r": 0.29,
+  "bias": -12.617,
+  "loa_low": -49.965,
+  "loa_high": 24.731,
+  "person_mae": 17.232,
+  "within5": 0.276
+ },
+ "references": {
+  "constant guess": {
+   "n": 163,
+   "people": 86,
+   "mae": 13.463,
+   "rmse": 17.448,
+   "r": -0.114,
+   "bias": -0.85,
+   "loa_low": -35.113,
+   "loa_high": 33.414,
+   "person_mae": 13.152,
+   "within5": 0.245
+  }
+ },
+ "by_quality": {
+  "high": {
+   "n": 93,
+   "people": 69,
+   "mae": 13.845,
+   "rmse": 19.391,
+   "r": 0.358,
+   "bias": -7.551,
+   "loa_low": -42.747,
+   "loa_high": 27.644,
+   "person_mae": 14.914,
+   "within5": 0.366,
+   "guess": 13.231
+  },
+  "medium": {
+   "n": 70,
+   "people": 29,
+   "mae": 21.059,
+   "rmse": 26.673,
+   "r": 0.264,
+   "bias": -19.347,
+   "loa_low": -55.594,
+   "loa_high": 16.9,
+   "person_mae": 21.979,
+   "within5": 0.157,
+   "guess": 13.771
+  }
+ },
+ "gain_over_guess": [
+  3.48,
+  0.521,
+  6.466
+ ]
+}

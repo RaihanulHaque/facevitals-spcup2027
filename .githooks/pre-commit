@@ -1,0 +1,4 @@
+#!/bin/sh
+# Turn on once per computer: git config core.hooksPath .githooks
+PY=$(command -v python || command -v python3)
+exec "$PY" scripts/privacy_check.py

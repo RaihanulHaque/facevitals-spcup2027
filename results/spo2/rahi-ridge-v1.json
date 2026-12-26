@@ -1,0 +1,97 @@
+{
+ "name": "rahi-ridge-v1",
+ "date": "2026-12-26",
+ "code": "7a28ac1+changes",
+ "note": "seven pulse numbers, straight-line model",
+ "target": "spo2",
+ "protocol": "v1",
+ "data": "hospital",
+ "extra": [],
+ "model": "ridge",
+ "features": "pulse-v2",
+ "settings": {},
+ "max_miss": null,
+ "weights": null,
+ "minutes": 0.1,
+ "scores": {
+  "n": 163,
+  "people": 86,
+  "mae": 2.726,
+  "rmse": 3.574,
+  "r": 0.117,
+  "bias": -1.261,
+  "loa_low": -7.836,
+  "loa_high": 5.314,
+  "person_mae": 2.706,
+  "n_low": 24,
+  "mae_low": 4.192,
+  "balanced": 3.332
+ },
+ "references": {
+  "constant guess": {
+   "n": 163,
+   "people": 86,
+   "mae": 1.933,
+   "rmse": 3.35,
+   "r": null,
+   "bias": 0.963,
+   "loa_low": -5.344,
+   "loa_high": 7.271,
+   "person_mae": 2.551,
+   "n_low": 24,
+   "mae_low": 6.958,
+   "balanced": 4.012
+  },
+  "health group only": {
+   "n": 163,
+   "people": 86,
+   "mae": 1.865,
+   "rmse": 2.892,
+   "r": 0.471,
+   "bias": 0.534,
+   "loa_low": -5.054,
+   "loa_high": 6.121,
+   "person_mae": 2.473,
+   "n_low": 24,
+   "mae_low": 4.604,
+   "balanced": 2.998
+  }
+ },
+ "by_quality": {
+  "high": {
+   "n": 93,
+   "people": 69,
+   "mae": 2.671,
+   "rmse": 3.77,
+   "r": 0.157,
+   "bias": -0.442,
+   "loa_low": -7.821,
+   "loa_high": 6.936,
+   "person_mae": 2.689,
+   "n_low": 19,
+   "mae_low": 4.654,
+   "balanced": 3.408,
+   "guess": 4.165
+  },
+  "medium": {
+   "n": 70,
+   "people": 29,
+   "mae": 2.799,
+   "rmse": 3.295,
+   "r": 0.154,
+   "bias": -2.349,
+   "loa_low": -6.912,
+   "loa_high": 2.214,
+   "person_mae": 2.679,
+   "n_low": 5,
+   "mae_low": 2.434,
+   "balanced": 2.63,
+   "guess": 3.362
+  }
+ },
+ "gain_over_guess": [
+  -0.679,
+  -0.935,
+  -0.416
+ ]
+}

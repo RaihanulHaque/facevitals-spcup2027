@@ -1,0 +1,4 @@
+loader = "ubfc1"
+kaggle = "fffahhim/dataset-1"
+private = false
+role = "test"  # never trained on

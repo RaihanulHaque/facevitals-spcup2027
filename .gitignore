@@ -2,7 +2,10 @@
 data/
 datasets/
 cache/
+shared/
 outputs/
+kmodal_outputs/
+trained/
 *.mp4
 *.mov
 *.avi
@@ -31,3 +34,5 @@ __pycache__/
 .venv/
 .ipynb_checkpoints/
 .DS_Store
+*.egg-info/
+build/
